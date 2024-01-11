@@ -13,7 +13,7 @@ HTML , CSS , JS, PHP , C, C++
 
 **What are your weakness?**
 
-Embracing new technology often poses initial challenges. Yet, through adaptability and problem-solving, these hurdles become stepping stones to innovation, pushing boundaries and unlocking the full potential of cutting-edge advancements.
+Embracing new technology often create initial challenges. Yet, through adaptability and problem-solving, I try to mitigate these hurdles with the full potential.
 
 **what influences you?**
 
