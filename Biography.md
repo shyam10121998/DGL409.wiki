@@ -15,7 +15,7 @@ HTML , CSS , JS, PHP , C, C++
 
 Embracing new technology often poses initial challenges. Yet, through adaptability and problem-solving, these hurdles become stepping stones to innovation, pushing boundaries and unlocking the full potential of cutting-edge advancements.
 
-****What influences you? ****
+**what influences you?**
 
 My creative process is deeply influenced by the dynamic world of creative design and UI/UX. The seamless fusion of aesthetics and functionality inspires me, driving a constant quest for innovative and user-centric solutions that elevate the overall user experience.
 
