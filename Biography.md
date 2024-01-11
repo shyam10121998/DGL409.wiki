@@ -3,6 +3,11 @@
 
 A dynamic and time-oriented creative thinker, adept at seamlessly blending ideas to generate innovative solutions. Thriving on deadlines, I excel in ideation, fostering engaging discussions, and swiftly crafting inventive concepts.
 
+**Different platforms you have use?**
+
+VS Code, Illustrator, PHP my Admin, Workspace, GitHub , Word press
+
+
 **Favourite medium or tool to work in and why?**
 
 GitHub : You can track your work as you add comments for the work yo do.
