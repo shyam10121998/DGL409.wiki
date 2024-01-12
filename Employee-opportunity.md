@@ -13,11 +13,11 @@ I choose this NOC because this was nearer to the field which I want to move in. 
 
 **Job posting that you would like to apply for**
 
-link: https://www.linkedin.com/jobs/view/3756072909/?alternateChannel=search&refId=eHn7yBqocXtFyHet%2BlBS2g%3D%3D&trackingId=XOZAqI%2B1YUdKKQE%2BZAuMSg%3D%3D
+**link:** https://www.linkedin.com/jobs/view/3756072909/?alternateChannel=search&refId=eHn7yBqocXtFyHet%2BlBS2g%3D%3D&trackingId=XOZAqI%2B1YUdKKQE%2BZAuMSg%3D%3D
 
-company name: Virtual Reality UI/UX Designer
+**company name:** Virtual Reality UI/UX Designer
 
-skills needed: Interaction Design
+**skills needed:** Interaction Design
 Storyboarding
 User Experience (UX)
 User Experience Design (UED)
@@ -28,7 +28,7 @@ Instructional Design
 Unity
 User Research
 
-skills I have: Interaction Design
+**skills I have:** Interaction Design
 Storyboarding
 User Experience (UX)
 User Experience Design (UED)
