@@ -4,7 +4,7 @@ Shyam Rachchh, an aspiring web developer presently enrolled in the Digital Desig
 
 **Educational Background:**
 
-My journeyyy in web development began with a Bachelor's in Computer Engineering from Darshan University, where I laid the foundation for my technical prowess (2017-2021). Building upon this, I embarked on a new chapter at North Island College in 2022, immersing myself in the Digital Design and Website Development course. Through challenging projects and cutting-edge courses, I've cultivated a robust skill set, gaining expertise in areas such as HTML, CSS, JavaScript, PHP and responsive design. These experiences have not only deepened my understanding but also fueled my enthusiasm for creating seamless and user-friendly digital experiences.
+My journey in web development began with a Bachelor's in Computer Engineering from Darshan University, where I laid the foundation for my technical prowess (2017-2021). Building upon this, I embarked on a new chapter at North Island College in 2022, immersing myself in the Digital Design and Website Development course. Through challenging projects and cutting-edge courses, I've cultivated a robust skill set, gaining expertise in areas such as HTML, CSS, JavaScript, PHP and responsive design. These experiences have not only deepened my understanding but also fueled my enthusiasm for creating seamless and user-friendly digital experiences.
 
 **Technical skills:**
 
