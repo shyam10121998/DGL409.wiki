@@ -32,7 +32,7 @@ Capstone Project: UI/UX Design for Innovative Digital Solutions
 
 Specialization: Leveraging my experience and certifications in UI/UX design, my Capstone project aims to showcase my expertise in creating user-centric digital experiences. Building upon my solid foundation in Adobe Illustrator, Adobe InDesign, Adobe Photoshop, and Figma, the project will emphasize design thinking fundamentals, wireframes, mood boards, and every aspect related to UI/UX.
 
-Ideas: The Capstone project will focus on developing an interactive and visually compelling mobile application aimed at enhancing user engagement in the e-learning space. The application will integrate intuitive navigation, responsive design, and personalized user experiences to create an environment that fosters effective learning. Drawing inspiration from my past projects, such as the nursery website and personal portfolio, the Capstone will demonstrate the seamless integration of aesthetic appeal with functionality.
+Ideas: The Capstone project will focus on developing an interactive and visually compelling WEB application aimed at enhancing user engagement in the e-learning space. The application will integrate intuitive navigation, responsive design, and personalized user experiences to create an environment that fosters effective learning. Drawing inspiration from my past projects, such as the nursery website and personal portfolio, the Capstone will demonstrate the seamless integration of aesthetic appeal with functionality.
 
 Moreover, I plan to implement advanced features, to cater to diverse learning styles. The project will not only highlight my technical skills in UI/UX design but also showcase my ability to ideate and innovate in the digital education sector.
 
