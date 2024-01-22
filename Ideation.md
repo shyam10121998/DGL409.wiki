@@ -45,7 +45,7 @@
 **Background:**
 
 **Name:** Alex Thompson
-**Age: **36
+**Age:** 36
 **Occupation:** Pre-school teacher
 **Location:** Toronto, canada
 **Technology Comfort:** Comfortable with technology, uses it for lesson planning and communication with parents.
@@ -72,7 +72,7 @@
 
 **2]** "Educators require an innovative early childhood education tool that goes beyond traditional methods, fostering a holistic learning experience for preschoolers while facilitating seamless collaboration between teachers and parents, ultimately enhancing the child's overall development."
 
-**3] **"Busy parents seek time-efficient and engaging educational solutions that seamlessly integrate into their daily routines, allowing them to actively contribute to their child's early education without compromising on the quality of learning experiences."
+**3]** "Busy parents seek time-efficient and engaging educational solutions that seamlessly integrate into their daily routines, allowing them to actively contribute to their child's early education without compromising on the quality of learning experiences."
 
 **Point of View:**
 
