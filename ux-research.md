@@ -63,14 +63,14 @@ Time-Efficient Tools: With a busy schedule, Alex needs time-efficient tools that
 **3] affinity diagrams:**
    
 
-**UX research cheat-sheet completed document:**
+**UX research cheat-sheet completed document:**
 **Field study:** studied about the field to identify what is needed to work on and who should be the target audience.
 **Competitive analysis:** Did competitive analysis to identify competitors and their product features.
 **Persona building:** Created persona after identifying target audience and their pain points, needs , frustrations.
 **Card sorting:** Created card sorting during the ideation exercise.
 **Requirement gathering:** gathered some of the requirements to start the project which includes how the website looks, what will be the content, how it will be displayed, what will be the features.
 
-**choose the research methods you plan to complete your project.  (You must plan at least one future UX research activity.)**
+**choose the research methods you plan to complete your project.  (You must plan at least one future UX research activity.)**
 I will work with the explore method from the ux research methods mentioned in the cheat-sheet.
 
 
