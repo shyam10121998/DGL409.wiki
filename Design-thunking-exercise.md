@@ -1,11 +1,11 @@
 **Design thinking exercise**
- **Stages of design thinking:**
+**Stages of design thinking:**
 **Empathize and Define:**
 In the initial stages of the design thinking cycle for PetConnect, I empathized with pet adopters and individuals dealing with the distress of losing a pet. This involved understanding their frustrations with complex adoption processes and the emotional turmoil associated with pet loss. I defined the problems as limited visibility in finding a variety of pets for adoption, a complex adoption process, lack of personalization in pet matches, community isolation during adoption, and the emotional turmoil faced by pet owners when their pets are lost.
 **Ideation with ChatGPT:**
 Using the generated problem statement and proposed solution as inputs, I asked ChatGPT to generate alternative solutions to address the identified problems. I prompted ChatGPT to provide at least 5 different alternatives, including solutions within my skillset and those involving tech stacks outside my experience. ChatGPT was also asked to offer more details, especially on the technical side.
 
- **Alternative solutions:**
+**Alternative solutions:**
 **1] Virtual Reality Adoption Experience:** 
 Develop a Virtual Reality (VR) experience within PetConnect, allowing users to virtually interact with pets before deciding to adopt. 
 Collaborate with VR technology experts to create an immersive and realistic adoption process. 
@@ -15,7 +15,7 @@ Explore partnerships with AI companies specializing in conversational interfaces
 **3] PetConnect Mobile Check-In App: **
 Develop a mobile app that allows pet owners to check in their pets' location periodically, aiding in faster reunifications when pets go missing. 
 Explore partnerships with GPS tracking technology providers for seamless integration. 
-**4] Smart Pet Identification Tags: **
+##**4] Smart Pet Identification Tags: **
 Introduce smart identification tags with embedded RFID or GPS technology, allowing for real-time tracking of pets and quick identification in case of loss. 
 Collaborate with companies specializing in smart pet technology to design and produce these tags.
 **5] PetConnect Educational Webinars:** 
