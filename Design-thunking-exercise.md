@@ -1,4 +1,4 @@
-Design thinking exercise
+**Design thinking exercise**
  Stages of design thinking:
 Empathize and Define:
 In the initial stages of the design thinking cycle for PetConnect, I empathized with pet adopters and individuals dealing with the distress of losing a pet. This involved understanding their frustrations with complex adoption processes and the emotional turmoil associated with pet loss. I defined the problems as limited visibility in finding a variety of pets for adoption, a complex adoption process, lack of personalization in pet matches, community isolation during adoption, and the emotional turmoil faced by pet owners when their pets are lost.
