@@ -6,7 +6,8 @@ In the initial stages of the design thinking cycle for PetConnect, I empathized 
 Using the generated problem statement and proposed solution as inputs, I asked ChatGPT to generate alternative solutions to address the identified problems. I prompted ChatGPT to provide at least 5 different alternatives, including solutions within my skillset and those involving tech stacks outside my experience. ChatGPT was also asked to offer more details, especially on the technical side.
 
 **Alternative solutions:**
-**1] Virtual Reality Adoption Experience:** 
+
+##**1] Virtual Reality Adoption Experience:** 
 Develop a Virtual Reality (VR) experience within PetConnect, allowing users to virtually interact with pets before deciding to adopt. 
 Collaborate with VR technology experts to create an immersive and realistic adoption process. 
 **2] Chatbot-Assisted Adoption Assistance: **
