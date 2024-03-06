@@ -49,7 +49,6 @@
 
 **Mood board:**
 
-![image](https://github.com/shyam10121998/DGL409/assets/79437136/144b6b5a-0a2c-4a02-8037-eb89b6835bf2)
-
+![Screenshot (334)](https://github.com/shyam10121998/DGL409/assets/79437136/45f1fdb9-7700-4cb6-a705-985eef5cc934)
  
 
