@@ -1,14 +1,3 @@
-**Shyam Rachchh**
-
-![image](https://github.com/shyam10121998/DGL409/assets/79437136/41a75e96-c00c-4b13-ac79-8c1eaf6be9a1)
-							 
-**About Me**
-
-Shyam, a seasoned website developer and UI/UX designer with a passion for creating captivating digital experiences. With six years of hands-on experience in HTML, CSS, and JavaScript development, coupled with three years of expertise in UI/UX design, I bring a comprehensive skill set to every project I undertake. 
-
-**Background**
-
-With a background deeply rooted in web development and design, I have honed my skills over the years to become a highly skilled and creative UI/UX designer. My journey began with mastering the fundamentals of HTML, CSS, and JavaScript, where I gained extensive experience in building responsive and visually appealing websites. 
 
 **Project Title & Subtitle**
 **Length: Project Title (1 line) & Subtitle (1–2 lines)**
