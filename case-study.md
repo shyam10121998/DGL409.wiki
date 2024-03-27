@@ -3,12 +3,14 @@
 
 ![image](https://github.com/shyam10121998/DGL409/assets/79437136/0781c1f0-c950-42ed-8c11-1d03ddbeadc7)
 
-Fit Finder is a web application designed to help users discover personalized fitness activities based on their preferences and energy levels. The primary objective of Fit Finder is to provide users with a convenient and accessible platform to explore a variety of fitness options that suit their individual needs and schedules.
+Fit Finder is a web application designed to help users discover personalized free fitness activities based on their preferences and energy levels. The primary objective of Fit Finder is to provide users with a convenient and accessible platform to explore a variety of fitness options that suit their individual needs and schedules. 
  
 **Technology Stack: **
 
 Fit Finder utilizes a combination of front-end and back-end technologies to deliver its functionality: 
-Front-end: HTML, CSS, JavaScript 
+Front-end: 
+![image](https://github.com/shyam10121998/DGL409/assets/79437136/3070742c-49a2-4b2a-a57d-6cbcda88bfad)
+
 Back-end: PHP 
 Database: MySQL (PhpMyAdmin) 
 
@@ -18,7 +20,7 @@ The development of Fit Finder began with extensive research to understand the ch
 
 **Development Process: **
 
-The development process of Fit Finder spanned several crucial stages. Initially, we focused on setting up the environment, configuring the server for PHP development, and establishing the MySQL database using PhpMyAdmin. Following this, integration played a pivotal role as we seamlessly incorporated APIs to enable real-time data retrieval, thereby enhancing the application's functionality. Subsequently, we prioritized user interface design, meticulously crafting a user-friendly interface to ensure easy navigation and interaction. Feature implementation followed suit, where we diligently executed key functionalities like personalized recommendations, user authentication, and API integration. Rigorous testing was then conducted to identify and rectify any bugs or issues. Finally, through a process of refinement driven by user feedback and testing results, we iterated on the application to enhance its usability and effectiveness.
+The development process of Fit Finder spanned several crucial stages. Initially, we focused on setting up the environment, configuring the server for PHP development, and establishing the MySQL database using PhpMyAdmin to input free fitness activities. Following this, integration played a pivotal role as we seamlessly incorporated APIs to enable real-time data retrieval, thereby enhancing the application's functionality. Subsequently, we prioritized user interface design, meticulously crafting a user-friendly interface to ensure easy navigation and interaction. Feature implementation followed suit, where we diligently executed key functionalities like personalized recommendations, user authentication, and API integration. Rigorous testing was then conducted to identify and rectify any bugs or issues. Finally, through a process of refinement driven by user feedback and testing results, we iterated on the application to enhance its usability and effectiveness.
 
 **Key Features: **
 
