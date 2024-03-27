@@ -49,19 +49,11 @@ Continuous testing and refinement were done, ensuring that the app consistently 
 
 By incorporating user insights and consistently refining the application, Fit Finder emerged as a robust and user-centric solution tailored to meet the diverse needs of its users. Additionally, the creation and review of wireframes played a crucial role in ensuring a smooth and intuitive user experience, ultimately enhancing the app's usability and accessibility.
 
-**User persona:**
-
-![image](https://github.com/shyam10121998/DGL409/assets/79437136/3a4921ab-b79d-4196-8beb-60941ea35929)
-![image](https://github.com/shyam10121998/DGL409/assets/79437136/aecd42f1-cca2-4d2d-8a1c-36cfe7da02fe)
-![image](https://github.com/shyam10121998/DGL409/assets/79437136/e098ea79-8ae8-4a66-87ea-1f4707d61c1d)
-![image](https://github.com/shyam10121998/DGL409/assets/79437136/0d9adaa1-08a8-4b70-9c45-b79ac1cb9954)
-
 **Results**
 **Length: 1 paragraph**
 
 The successful deployment and launch of Fit Finder mark a significant milestone in providing users with an innovative fitness solution. Moving forward, reflections on the development journey highlight areas for improvement, including enhancing the user interface and optimizing for mobile devices, ensuring continued growth and user satisfaction.
 
-![image](https://github.com/shyam10121998/DGL409/assets/79437136/991ab664-dcf8-48f9-979a-5f29082b5e63)
 
 
 
