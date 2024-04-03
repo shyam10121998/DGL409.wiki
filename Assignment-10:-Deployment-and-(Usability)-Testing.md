@@ -2,7 +2,7 @@
 
 -> I've chosen to utilize imgd.ca as the primary hosting platform for my project. Imgd.ca, offers a comprehensive suite of hosting services tailored specifically for web development projects. 
 
--**> Advantages of Imgd.ca: **
+**-> Advantages of Imgd.ca: **
 
 >>Reliability: 
 
