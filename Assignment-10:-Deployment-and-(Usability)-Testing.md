@@ -34,5 +34,10 @@ Imgd.ca supports a wide range of programming languages, frameworks, and technolo
 ![image](https://github.com/shyam10121998/DGL409/assets/79437136/9b4dfe8a-ec95-41d8-84b8-98f8348c44f9)
 ![image](https://github.com/shyam10121998/DGL409/assets/79437136/acac5142-818a-49b0-95a5-4e694dc52c79)
 
+5] Address any issues and iterate at least once:
+
+-> As for now, there were no link breaks just the thing I found is one or two images were not loading properly. Also, I haven’t gone through responsiveness of the website. So, it is not seen properly on the small screens.
+
+
  
  
