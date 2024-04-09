@@ -10,23 +10,27 @@ Many students encounter challenges in finding affordable and diverse fitness act
 
 **Name:** Alex 
 **Age:** 20 years
-**occupation:** ![image](https://github.com/shyam10121998/DGL409/assets/79437136/f3f36392-840d-429d-85f5-bc2b3894b398)
-**Annual income:** ![image](https://github.com/shyam10121998/DGL409/assets/79437136/24198476-fd83-4d8f-b96e-150e73356685)
+**occupation:** Full time college student
+**Annual income:** $0[Reliant on parental support]
 **Pain points:**
-1] 
-![image](https://github.com/shyam10121998/DGL409/assets/79437136/80fe9cee-8f92-40f0-95f9-022e1a848d4b)
+1] Struggles to maintain a healthy lifestyle while juggling a demanding academic schedule and extracurricular activities. 
 
+2] Feels overwhelmed by the pressure to excel academically, often neglecting physical health and well-being. 
+
+3] Experiences occasional bouts of stress and anxiety due to academic workload and social pressures. 
 
 
 **Frustrations:**
-1] Difficulty in finding fitness activities that cater to the diverse interests and energy levels of each family member.
-2] Limited options for family-friendly fitness activities in their local area, leading to repetitive and uninspiring workouts.
-3] Struggle to balance work and family commitments while also prioritizing physical activity, resulting in inconsistency in their fitness routine.
+1] Limited access to affordable fitness options, as most activities come with a financial burden that is difficult to manage without personal income. 
+
+2] Lacks motivation to prioritize fitness due to time constraints and competing demands for time and energy.
 
 **Needs:**
-1] Engaging and interactive fitness activities that appeal to both adults and children, fostering a sense of unity and enjoyment within the family.
-2] Access to recommendations for outdoor adventures or recreational sports that promote family bonding while encouraging physical activity and exploration.
-3] Convenient access to comprehensive information about local fitness events and facilities offering family-oriented programs, ensuring ease of planning and participation.
+1] Access to convenient and cost-effective fitness activities that can easily integrate into their busy schedule without requiring significant time commitment. 
+2] Guidance on stress management techniques and resources to help cope with academic pressures and maintain mental well-being. 
+
+3] Opportunities to connect with peers and build a supportive community around health and fitness goals, fostering motivation and accountability.
+
 
 **user persona 2:**
 ![image](https://github.com/shyam10121998/DGL409/assets/79437136/7e1954a0-1639-4145-8714-44b9c82c38a7)
@@ -51,25 +55,34 @@ Many students encounter challenges in finding affordable and diverse fitness act
 3] Guidance on time-efficient workout strategies and resources to help her make the most of her limited free time between classes and work commitments, empowering her to prioritize her health and well-being amidst her busy lifestyle.
 
 **User persona 3:**
-![image](https://github.com/shyam10121998/DGL409/assets/79437136/66295a03-c608-4c35-8a1d-3d9f6764a8c3)
+![image](https://github.com/shyam10121998/DGL409/assets/79437136/7acbb45c-63d9-4ef9-af71-ef02f67d556d)
 
 
-**Name:** Michael
-**Age:** 32 years
-**occupation:** Software engineer
-**Annual income:** 85,000$ per year
+**Name:** Jamie
+**Age:** 23 years
+**occupation:** Graduare student and a part time intern
+**Annual income:** 20,000$ per year[frpm internship and a part time work] 
 **Pain points:**
-1] Concerns about the negative impact of a sedentary lifestyle and lack of physical activity on his health and well-being, compounded by the demands of his professional career.
-2] Desire for effective strategies and resources to overcome barriers to fitness, such as fatigue, time constraints, and lack of motivation, in order to prioritize his physical health and well-being.
+1] Struggles to find a balance between academic demands, part-time work, and personal life, leaving little time for fitness and self-care activities. 
+
+2]Feels isolated and disconnected from peers due to the demanding nature of their graduate program and limited social opportunities. 
+
+3]Experiences stress and burnout from the pressure to succeed academically and secure future career prospects.
+
 
 **Frustrations:**
-1] Difficulty in finding time and motivation to prioritize fitness amidst long hours at work, leading to frustration and neglect of physical health.
-2] Feeling drained and fatigued after hectic workdays, making it challenging to summon the energy and motivation to engage in regular exercise or physical activity.
+1] Limited access to affordable fitness options that accommodate their busy schedule and fluctuating energy levels. 
+
+2] Difficulty in finding fitness activities that align with personal preferences and interests, leading to a lack of motivation to prioritize physical health.
+
 
 **Needs:**
-1] Easy access to fitness activities tailored to his energy levels and available time slots, allowing him to seamlessly incorporate exercise into his busy schedule without feeling overwhelmed.
-2] Motivational support and encouragement to overcome fatigue and maintain consistency in his fitness routine, empowering him to stay on track with his health and wellness goals.
-3] Variety in workout options, including both high-intensity workouts and stress-relieving activities, to keep him engaged and interested in staying active amidst his demanding professional life.
+1] Flexible fitness solutions that can adapt to their ever-changing schedule and energy levels, offering convenient options for quick workouts or relaxation activities. 
+
+2] Access to a supportive community of like-minded individuals who understand the challenges of balancing academic and professional responsibilities, providing motivation and accountability. 
+
+3] Guidance on time management and stress-reduction techniques to help navigate the demands of graduate school and maintain overall well-being.
+
 
 **Competitive landscape:**
 
