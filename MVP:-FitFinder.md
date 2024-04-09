@@ -1,20 +1,22 @@
 ![image](https://github.com/shyam10121998/DGL409/assets/79437136/38984fa1-ee03-45b8-af89-8e49b456e073)
 
 **Problem definition:**
-Many individuals face challenges in finding suitable fitness activities that align with their energy levels, preferences, and available time. Traditional fitness apps often lack the ability to provide personalized recommendations based on these factors, leading to frustration and disengagement among users. Moreover, there is a gap in the market for a fitness app that caters to individuals with varying energy levels, from those seeking high-intensity workouts to those preferring low-impact activities. Additionally, users often struggle to discover new and engaging fitness options beyond the typical gym routine, limiting their ability to maintain a consistent and enjoyable fitness regimen. This lack of personalized guidance and variety in fitness options contributes to user dissatisfaction and hampers their overall fitness journey. Therefore, there is a clear need for a solution that addresses these challenges and provides users with personalized, diverse, and engaging fitness recommendations tailored to their unique preferences and energy levels.
+Many students encounter challenges in finding affordable and diverse fitness activities that align with their energy levels, preferences, and busy schedules. Traditional fitness apps often fail to provide personalized recommendations tailored to students' unique needs, leading to frustration and limited engagement. The high cost associated with fitness memberships and activities further exacerbates the issue, posing a significant barrier to access for students. Therefore, there is a clear need for a solution that specifically addresses these challenges by offering students access to a range of free or low-cost fitness options tailored to their preferences and energy levels. While focusing primarily on students, this solution aims to ensure inclusivity and accessibility for all individuals seeking affordable and engaging fitness activities.
+
 
 **user persona 1:**
 ****
-![image](https://github.com/shyam10121998/DGL409/assets/79437136/b66c2c3c-98d1-43b2-a727-65fb64641522)
+![image](https://github.com/shyam10121998/DGL409/assets/79437136/bc148fe8-e71c-43b5-8718-79a7f5ac4b45)
 
-**Name:** David and Sarah 
-**Age:** David(40 years) sarah (38 years)
-**occupation:** David(Accountant) , Sarah(Housewife)
-**Annual income:** 100,000$ per year
+**Name:** Alex 
+**Age:** 20 years
+**occupation:** ![image](https://github.com/shyam10121998/DGL409/assets/79437136/f3f36392-840d-429d-85f5-bc2b3894b398)
+**Annual income:** ![image](https://github.com/shyam10121998/DGL409/assets/79437136/24198476-fd83-4d8f-b96e-150e73356685)
 **Pain points:**
-1] Feeling disconnected as a family due to the lack of engaging and interactive fitness activities that everyone can participate in together.
-2] Concerns about the physical health and well-being of each family member due to the absence of regular exercise and outdoor recreation.
-3] Frustration with the scarcity of resources and information regarding family-oriented fitness programs and facilities in their community.
+1] 
+![image](https://github.com/shyam10121998/DGL409/assets/79437136/80fe9cee-8f92-40f0-95f9-022e1a848d4b)
+
+
 
 **Frustrations:**
 1] Difficulty in finding fitness activities that cater to the diverse interests and energy levels of each family member.
