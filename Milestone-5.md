@@ -170,6 +170,10 @@ Fit Finder was successfully deployed and launched, making it accessible to users
  
 the server environment and deploying the application to ensure seamless access for users.
 
+![image](https://github.com/shyam10121998/DGL409/assets/79437136/5fe322c2-f3a3-4c4c-8339-e0212443dc42)
+![image](https://github.com/shyam10121998/DGL409/assets/79437136/1b32a544-62e0-4ba7-9986-d62a6f586e0a)
+
+
 Reflection:
 The development journey of Fit Finder has been insightful, allowing for the application of technical skills in solving real-world challenges. Reflecting on the project, there are areas for future improvement, including enhancing the user interface, implementing advanced filtering options, and optimizing for mobile devices.
 
